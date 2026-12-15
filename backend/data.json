@@ -1,0 +1,129 @@
+[
+  {
+    "id": 1,
+    "nomi": "Simfonik Orkestr Konserti",
+    "kategoriya": "konsert",
+    "narx": 50000,
+    "mavjud": true,
+    "teglar": [
+      "musiqa",
+      "jonli",
+      "klassika"
+    ]
+  },
+  {
+    "id": 2,
+    "nomi": "IT va Texnologiyalar Ko'rgazmasi",
+    "kategoriya": "korgazma",
+    "narx": 15000,
+    "mavjud": true,
+    "teglar": [
+      "it",
+      "texnologiya",
+      "ai"
+    ]
+  },
+  {
+    "id": 3,
+    "nomi": "\"O'tkan kunlar\" Spektakli",
+    "kategoriya": "teatr",
+    "narx": 40000,
+    "mavjud": true,
+    "teglar": [
+      "dramma",
+      "klassika",
+      "teatr"
+    ]
+  },
+  {
+    "id": 4,
+    "nomi": "Jazz Kechasi",
+    "kategoriya": "konsert",
+    "narx": 70000,
+    "mavjud": true,
+    "teglar": [
+      "jazz",
+      "musiqa",
+      "jonli"
+    ]
+  },
+  {
+    "id": 5,
+    "nomi": "Robototexnika Festivali",
+    "kategoriya": "korgazma",
+    "narx": 20000,
+    "mavjud": false,
+    "teglar": [
+      "robot",
+      "it",
+      "festival"
+    ]
+  },
+  {
+    "id": 6,
+    "nomi": "Stend-ap Shou",
+    "kategoriya": "konsert",
+    "narx": 60000,
+    "mavjud": true,
+    "teglar": [
+      "yumor",
+      "shou"
+    ]
+  },
+  {
+    "id": 7,
+    "nomi": "Zamonaviy San'at Ko'rgazmasi",
+    "kategoriya": "korgazma",
+    "narx": 30000,
+    "mavjud": true,
+    "teglar": [
+      "sanat",
+      "korgazma"
+    ]
+  },
+  {
+    "id": 8,
+    "nomi": "Milliy Raqslar Kechasi",
+    "kategoriya": "konsert",
+    "narx": 45000,
+    "mavjud": true,
+    "teglar": [
+      "milliy",
+      "raqs"
+    ]
+  },
+  {
+    "id": 9,
+    "nomi": "Startap Forum 2026",
+    "kategoriya": "korgazma",
+    "narx": 100000,
+    "mavjud": true,
+    "teglar": [
+      "business",
+      "it",
+      "forum"
+    ]
+  },
+  {
+    "id": 10,
+    "nomi": "Klassik Kino Kechasi",
+    "kategoriya": "teatr",
+    "narx": 25000,
+    "mavjud": false,
+    "teglar": [
+      "kino",
+      "klassika"
+    ]
+  },
+  {
+    "id": 1797301177895,
+    "nomi": "kitob taqdimoti",
+    "kategoriya": "konsert",
+    "narx": 20000,
+    "mavjud": true,
+    "teglar": [
+      "musiqa",
+      "kitob"
+    ]
+  }
+]
