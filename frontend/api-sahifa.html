@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shahar ob-havosi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+    <header>
+        <div class="container nav-container">
+            <h1>🌤 Tadbir kuni ob-havo</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Bosh sahifa</a></li>
+                    <li><a href="katalog.html">Katalog & Qidiruv</a></li>
+                    <li><a href="aloqa.html">Chipta Buyurtma</a></li>
+                    <li><a href="api-sahifa.html">Ob-havo</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <section class="booking-form-section">
+            <h3>Tadbirga borishdan oldin ob-havoni tekshiring</h3>
+            <form id="obhavo-forma" class="booking-form">
+                <div class="form-group">
+                    <label for="shahar">Shahar nomi:</label>
+                    <input type="text" id="shahar" placeholder="Masalan: Urganch">
+                </div>
+                <button type="submit" id="qidirish-btn" class="btn submit-btn">Qidirish</button>
+            </form>
+            <p id="holat" role="status"></p>
+        </section>
+
+        <section id="natija" class="events-grid"></section>
+    </main>
+    <script src="js/tashqi-api.js"></script>
+</body>
+</html>
